@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#10172b" />
+  <meta name="description" content="Slice fruit, build combos, and dodge bombs in a bright arcade challenge." />
+  <title>Fruit Frenzy – Play Free Online | Mini Game Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../site.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Mini Game Arcade home"><span class="brand-mark">✦</span><span>MINI<span class="brand-accent"> GAME ARCADE</span></span></a>
+      <nav class="game-site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../guides.html">Game guides</a><a href="../about.html">About</a></nav>
+      <div class="top-actions">
+        <span class="mode-pill"><span class="live-dot"></span> ARCADE MODE</span>
+        <button class="icon-button" id="soundBtn" type="button" aria-label="Turn sound off" title="Toggle sound"><span id="soundIcon">♫</span></button>
+      </div>
+    </header>
+
+    <section class="intro" id="home">
+      <div class="eyebrow"><span>✦</span> THE FRESH SQUEEZE CHALLENGE</div>
+      <h1>Slice into<br><span>the good stuff.</span></h1>
+      <p class="intro-copy">A little focus. A lot of fruit. How high can you score?</p>
+    </section>
+
+    <section class="game-layout" aria-label="Fruit slicing game">
+      <aside class="side-panel left-panel">
+        <div class="panel-kicker">YOUR MISSION</div>
+        <div class="mission-icon">🍉</div>
+        <h2>Stay sharp.</h2>
+        <p>Slice the fruit, chain your combos, and keep your eyes peeled.</p>
+        <div class="rule-line"><span class="rule-symbol fruit-symbol">●</span><span><b>Fruit</b><small>+10 points each</small></span></div>
+        <div class="rule-line"><span class="rule-symbol bomb-symbol">✹</span><span><b>Bombs</b><small>Don't touch these!</small></span></div>
+      </aside>
+
+      <div class="game-column">
+        <div class="scorebar">
+          <div class="stat-card score-card"><span class="stat-label">SCORE</span><strong id="score">0000</strong></div>
+          <div class="stat-card timer-card"><span class="stat-label">TIME LEFT</span><strong id="timer">60<span>s</span></strong></div>
+          <div class="stat-card best-card"><span class="stat-label">BEST</span><strong id="best">0000</strong></div>
+        </div>
+        <div class="arena-wrap">
+          <canvas id="gameCanvas" aria-label="Game area. Swipe or move your pointer to slice fruit. Avoid bombs." role="img"></canvas>
+          <div class="arena-vignette"></div>
+          <div class="combo-pop" id="comboPop" aria-live="polite"></div>
+          <div class="overlay" id="overlay">
+            <div class="overlay-card" id="overlayCard">
+              <div class="overlay-emoji" id="overlayEmoji">🍓</div>
+              <div class="overlay-tag" id="overlayTag">READY, SET, SLICE</div>
+              <h2 id="overlayTitle">Fruit Frenzy</h2>
+              <p id="overlayText">Swipe through as much fruit as you can in 60 seconds. Keep your blade away from the bombs!</p>
+              <div class="howto"><span><i>↗</i> Swipe to slice</span><span><i>✹</i> Avoid bombs</span><span><i>⚡</i> Build combos</span></div>
+              <button class="primary-btn" id="startBtn" type="button">LET'S PLAY <span>→</span></button>
+              <small class="overlay-hint">TIP: Faster, cleaner swipes make bigger combos.</small>
+            </div>
+          </div>
+          <div class="pause-chip" id="pauseChip" hidden>Ⅱ &nbsp; PAUSED</div>
+          <div class="arena-hud"><span><span class="hud-dot"></span> LIVE PLAY</span><span id="comboHud">COMBO ×1</span></div>
+        </div>
+        <div class="game-controls">
+          <button class="control-btn pause-btn" id="pauseBtn" type="button" disabled><span>Ⅱ</span> PAUSE</button>
+          <button class="control-btn restart-btn" id="restartBtn" type="button"><span>↻</span> RESTART</button>
+          <div class="controls-note"><span>⌁</span> MOUSE OR TOUCH TO SLICE</div>
+        </div>
+      </div>
+
+      <aside class="side-panel right-panel">
+        <div class="panel-kicker">SLICE GUIDE</div>
+        <div class="guide-fruit">🍊 🍇 🍍</div>
+        <h2>Make it juicy.</h2>
+        <p>Slice multiple fruits in one swipe to earn a combo bonus.</p>
+        <div class="combo-example"><span>3×</span><div><b>Combo boost</b><small>+5 bonus per extra fruit</small></div></div>
+        <div class="best-tip"><span>✦ PRO TIP</span><p>Watch for fruit clusters. One swipe can make all the difference.</p></div>
+      </aside>
+    </section>
+    <footer><span>MADE FOR QUICK REFLEXES</span><span>✦ &nbsp; STAY FRESH. STAY FOCUSED.</span></footer>
+  </main>
+  <script src="../game.js" defer></script>
+</body>
+</html>
