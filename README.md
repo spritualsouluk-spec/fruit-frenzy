@@ -27,7 +27,7 @@ You can double-click `index.html` for a basic preview. For a local HTTP server, 
 ## Before public launch / AdSense review
 
 - Replace the contact-page notice with a real, monitored email address. No email was supplied, so none has been invented.
-- Review the Privacy Policy and Terms against your actual practices and applicable requirements. The policy currently reflects the code as supplied: Fruit Frenzy stores its best score in browser local storage; no AdSense code or analytics is installed. Update the policy before adding advertising, analytics, forms or other tracking.
+- Review the Privacy Policy and Terms against your actual practices and applicable requirements. The policy currently reflects the code as supplied: Fruit Frenzy stores its best score in browser local storage; AdSense code is installed and analytics is not. Update the policy before adding advertising, analytics, forms or other tracking.
 - Confirm all pages and links on the live URL. AdSense approval is not guaranteed.
 - Only add new games after they are fully implemented and tested. No non-working game cards are included.
 
