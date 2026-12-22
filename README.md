@@ -6,6 +6,7 @@ A lightweight static arcade website built with HTML, CSS and vanilla JavaScript.
 
 - `index.html` — arcade homepage
 - `games/fruit-frenzy.html` — playable Fruit Frenzy page
+- `games/snake.html`, `games/snake.css`, `games/snake.js` — Snake Game
 - `game.js` and `styles.css` — original Fruit Frenzy game logic and styling (preserved)
 - `about.html`, `contact.html`, `privacy.html`, `terms.html`, `guides.html` — supporting pages
 - `site.css`, `site.js` — shared site layout and responsive navigation
@@ -23,6 +24,17 @@ You can double-click `index.html` for a basic preview. For a local HTTP server, 
 4. Keep the root directory at `./`. No build command or install command is required.
 5. Set the output directory to `.` if Vercel asks for one, then deploy.
 6. Replace `YOUR-VERCEL-DOMAIN.vercel.app` in `robots.txt` and `sitemap.xml` with your actual deployed hostname, then commit the update.
+
+## Snake Game
+
+- Controls: arrow keys / WASD, Space or P (pause), Enter (start), R (restart), M (sound); swipe or on-screen pad on touch devices.
+- Speed settings are in `LEVELS` at the top of `games/snake.js`; grid size is `GRID`.
+- Best scores are stored per difficulty in `localStorage`.
+- Ad placements are the empty `.ad-slot` elements in `games/snake.html`. The page does not load AdSense; add your script and ad unit when ready.
+
+## Update an existing deployment
+
+Copy these files over your repository (or upload them with GitHub's "Add file → Upload files"), commit to the production branch, and Vercel redeploys automatically. Then open `/games/snake.html` on your live site.
 
 ## Before public launch / AdSense review
 

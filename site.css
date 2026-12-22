@@ -4,3 +4,5 @@
 @media(max-width:760px){.site-nav{min-height:62px;flex-wrap:wrap;padding:10px 0}.menu-toggle{display:block}.site-links{display:none;width:100%;padding:8px 0 12px;flex-direction:column;align-items:flex-start;gap:12px}.site-links.open{display:flex}.hero{padding:55px 0 35px}.hero p{font-size:15px}.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.game-site-nav{display:none}}
 @media(max-width:520px){.site-wrap{width:min(100% - 26px,1120px)}.game-grid{grid-template-columns:1fr}.game-art{min-height:140px}.section-head{display:block}.section-head .button{margin-top:14px}.content-layout{padding-top:35px}.footer-inner{display:block}.footer-links{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Snake card preview */
+.snake-art{background:linear-gradient(rgba(57,255,136,.08) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,rgba(57,255,136,.08) 1px,transparent 1px) 0 0/22px 22px,#07130f}.snake-art svg{max-width:90%;filter:drop-shadow(0 0 8px rgba(57,255,136,.65))}.snake-art .orb{filter:drop-shadow(0 0 5px #ff4f8b)}
