@@ -7,6 +7,7 @@ A lightweight static arcade website built with HTML, CSS and vanilla JavaScript.
 - `index.html` — arcade homepage
 - `games/fruit-frenzy.html` — playable Fruit Frenzy page
 - `games/snake.html`, `games/snake.css`, `games/snake.js` — Snake Game
+- `games/brick-breaker.html`, `.css`, `.js` — Brick Breaker
 - `game.js` and `styles.css` — original Fruit Frenzy game logic and styling (preserved)
 - `about.html`, `contact.html`, `privacy.html`, `terms.html`, `guides.html` — supporting pages
 - `site.css`, `site.js` — shared site layout and responsive navigation
