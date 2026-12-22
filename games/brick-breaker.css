@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body.site-body{background:radial-gradient(circle at 50% 0,#26155c,#090720 60%) fixed #090720;text-align:center}
+.back-link{display:inline-block;margin:14px 0;color:#5ff;text-decoration:none;font-weight:700}
+.bb-page{max-width:640px;margin:auto;padding:0 12px}
+.bb-page h1{margin:0;font-size:2.4rem;text-shadow:0 0 14px #f3c}
+.stats{display:flex;gap:4px;max-width:480px;margin:8px auto}
+.stats span{flex:1;border:1px solid #5ff6;border-radius:8px;font-size:.75rem;padding:4px}
+.stats b{display:block;font-size:1.1rem;color:#ff6}
+.stage{position:relative;width:min(100%,480px,56vh);min-width:260px;margin:auto}
+canvas{display:block;width:100%;aspect-ratio:4/5;background:#05040f;border:2px solid #5ff;border-radius:14px;box-shadow:0 0 24px #5ff6;touch-action:none}
+#screen{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;background:#05040fcc;border-radius:14px;padding:12px}
+#screen[hidden],[hidden]{display:none!important}
+.bb-page button,.bb-page select{font:inherit;color:#fff;background:#2b1a66;border:1px solid #a7f;border-radius:8px;padding:10px 14px;cursor:pointer}
+.bb-page button:focus-visible,.bb-page a:focus-visible,select:focus-visible{outline:3px solid #ff6}
+.controls{display:flex;gap:6px;justify-content:center;margin:8px 0;touch-action:none;user-select:none;-webkit-user-select:none}
+#left,#right{flex:1;max-width:90px;font-size:1.4rem}
+.small{font-size:.8rem;padding:4px 8px}
+#power{min-height:1.5em;margin:4px;color:#ff6}
+.ad-space{min-height:100px;margin:32px 0}
+.bb-page section{text-align:left}
+
+/* Fit the board and its controls on one screen */
+.stage{width:min(100%,480px,max(240px,calc((100vh - 245px) * .8)));min-width:0;scroll-margin-top:136px}
+@media (max-width:420px){.controls{gap:4px}.controls button{padding:10px 6px!important;font-size:.82rem!important;min-width:0}#left,#right{font-size:1.3rem!important}}
+@media (max-height:560px){
+  .site-header{position:static}
+  .stage{width:min(100%,calc((100vh - 110px) * .8));scroll-margin-top:6px}
+}
